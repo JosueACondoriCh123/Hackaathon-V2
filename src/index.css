@@ -1,0 +1,126 @@
+/* Fuentes Dirección B · «Atardecer» — debe ir antes que cualquier otra regla */
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Geist:wght@400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --animate-float-slow: float-slow 6s ease-in-out infinite;
+  --animate-fade-in-up: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-fade-in-up-delay-1: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.15s forwards;
+  --animate-fade-in-up-delay-2: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
+  --animate-fade-in-up-delay-3: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.45s forwards;
+  --animate-fade-in-up-delay-4: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.6s forwards;
+  --animate-shimmer: shimmer 3s linear infinite;
+  --animate-pulse-slow: pulse-slow 10s ease-in-out infinite;
+  --animate-glow: glow 2.5s ease-in-out infinite alternate;
+  --animate-gradient-move: gradient-move 8s ease infinite;
+
+  @keyframes float-slow {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+  }
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes shimmer {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  @keyframes pulse-slow {
+    0%, 100% { opacity: 0.1; transform: scale(1) translate(0px, 0px); }
+    50% { opacity: 0.25; transform: scale(1.15) translate(10px, -15px); }
+  }
+  @keyframes glow {
+    from {
+      box-shadow: 0 4px 20px -2px rgba(47, 216, 216, 0.15), 0 0 0 1px rgba(47, 216, 216, 0.1);
+    }
+    to {
+      box-shadow: 0 12px 30px 4px rgba(139, 92, 246, 0.35), 0 0 0 1.5px rgba(139, 92, 246, 0.3);
+    }
+  }
+  @keyframes gradient-move {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+  }
+}
+
+@utility bg-shimmer {
+  background: linear-gradient(90deg, #2fd8d8, #8b5cf6, #2fd8d8);
+  background-size: 200% auto;
+}
+
+@utility bg-gradient-animate {
+  background: linear-gradient(135deg, #0c1130 0%, #161a3e 50%, #0c1130 100%);
+  background-size: 200% 200%;
+}
+
+:root {
+  /* Tema cálido oscuro */
+  --text: #b5a593;
+  --text-h: #f5ece0;
+  --bg: #16110d;
+  --border: #3a2f25;
+  --surface: #221a14;
+  --code-bg: #1f2028;
+  --accent: #ff7a4d;
+  --accent-bg: rgba(255, 122, 77, 0.15);
+  --accent-border: rgba(255, 122, 77, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.5) 0 30px 70px -30px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+
+  --sans: "Geist", system-ui, "Segoe UI", Roboto, sans-serif;
+  --heading: "Space Grotesk", system-ui, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.1px;
+  color-scheme: dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+#root {
+  width: 100%;
+  min-height: 100svh;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading);
+  color: var(--text-h);
+}
+
+p {
+  margin: 0;
+}
+
+code {
+  font-family: var(--mono);
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  border-radius: 4px;
+  color: var(--text-h);
+  background: var(--code-bg);
+}

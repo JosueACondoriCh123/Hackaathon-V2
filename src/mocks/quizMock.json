@@ -1,0 +1,76 @@
+{
+  "quizTitle": "Evaluación Formativa: Fundamentos de la Célula",
+  "sourceMaterialReference": "Biología General — Unidad 2: La Célula y sus Procesos (págs. 34-58)",
+  "questions": [
+    {
+      "questionId": "q1",
+      "questionText": "¿Cuál es la principal función de la mitocondria en la célula eucariota?",
+      "options": [
+        { "id": "A", "text": "Almacenar el material genético de la célula." },
+        { "id": "B", "text": "Producir energía en forma de ATP mediante la respiración celular." },
+        { "id": "C", "text": "Sintetizar proteínas a partir del ARN mensajero." },
+        { "id": "D", "text": "Controlar el ingreso y salida de sustancias de la célula." }
+      ],
+      "correctOption": "B",
+      "conceptualTopic": "Organelos celulares y producción de energía",
+      "documentReference": "Unidad 2, pág. 41",
+      "explanation": "La mitocondria es el organelo encargado de la respiración celular, proceso en el que se produce ATP (la moneda energética de la célula). Almacenar material genético corresponde al núcleo, la síntesis de proteínas a los ribosomas y el control de sustancias a la membrana plasmática."
+    },
+    {
+      "questionId": "q2",
+      "questionText": "¿Qué proceso permite a las plantas convertir la energía luminosa en energía química?",
+      "options": [
+        { "id": "A", "text": "La respiración celular." },
+        { "id": "B", "text": "La fermentación." },
+        { "id": "C", "text": "La fotosíntesis." },
+        { "id": "D", "text": "La digestión." }
+      ],
+      "correctOption": "C",
+      "conceptualTopic": "Fotosíntesis y metabolismo vegetal",
+      "documentReference": "Unidad 2, pág. 49",
+      "explanation": "La fotosíntesis es el proceso por el cual las plantas captan la energía luminosa del sol y la transforman en energía química almacenada en glucosa. La respiración celular hace lo contrario: libera esa energía química."
+    },
+    {
+      "questionId": "q3",
+      "questionText": "¿Qué estructura diferencia principalmente a una célula procariota de una eucariota?",
+      "options": [
+        { "id": "A", "text": "La presencia de membrana plasmática." },
+        { "id": "B", "text": "La presencia de citoplasma." },
+        { "id": "C", "text": "La presencia de ribosomas." },
+        { "id": "D", "text": "La ausencia de un núcleo definido." }
+      ],
+      "correctOption": "D",
+      "conceptualTopic": "Tipos de células: procariotas y eucariotas",
+      "documentReference": "Unidad 2, pág. 36",
+      "explanation": "La diferencia clave es que las células procariotas NO poseen un núcleo definido por membrana; su material genético está disperso en el citoplasma. Membrana, citoplasma y ribosomas están presentes en ambos tipos de célula."
+    },
+    {
+      "questionId": "q4",
+      "questionText": "¿Cuál es la función de la membrana plasmática?",
+      "options": [
+        { "id": "A", "text": "Regular el paso de sustancias hacia dentro y fuera de la célula." },
+        { "id": "B", "text": "Producir energía para la célula." },
+        { "id": "C", "text": "Almacenar y duplicar el ADN." },
+        { "id": "D", "text": "Dar rigidez exclusiva a las células animales." }
+      ],
+      "correctOption": "A",
+      "conceptualTopic": "Membrana plasmática y transporte celular",
+      "documentReference": "Unidad 2, pág. 38",
+      "explanation": "La membrana plasmática es selectivamente permeable: regula qué sustancias entran y salen de la célula. La producción de energía corresponde a la mitocondria y la duplicación del ADN al núcleo."
+    },
+    {
+      "questionId": "q5",
+      "questionText": "Los ribosomas son los organelos responsables de:",
+      "options": [
+        { "id": "A", "text": "La fotosíntesis." },
+        { "id": "B", "text": "La síntesis de proteínas." },
+        { "id": "C", "text": "La digestión celular." },
+        { "id": "D", "text": "El transporte de lípidos." }
+      ],
+      "correctOption": "B",
+      "conceptualTopic": "Síntesis de proteínas",
+      "documentReference": "Unidad 2, pág. 44",
+      "explanation": "Los ribosomas leen el ARN mensajero y ensamblan los aminoácidos para formar proteínas. La digestión celular corresponde a los lisosomas y la fotosíntesis a los cloroplastos."
+    }
+  ]
+}

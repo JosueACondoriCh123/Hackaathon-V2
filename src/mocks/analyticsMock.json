@@ -1,0 +1,52 @@
+{
+  "quizTitle": "Evaluación Formativa: Fundamentos de la Célula",
+  "totalStudents": 28,
+  "averageScore": 64,
+  "topics": [
+    {
+      "conceptualTopic": "Fotosíntesis y metabolismo vegetal",
+      "totalQuestionsEvaluated": 28,
+      "totalErrors": 19,
+      "failureRatePercentage": 68,
+      "criticalQuestionSample": "¿Qué proceso permite a las plantas convertir la energía luminosa en energía química?",
+      "commonWrongOptionSelected": "A",
+      "affectedStudentsCount": 19
+    },
+    {
+      "conceptualTopic": "Síntesis de proteínas",
+      "totalQuestionsEvaluated": 28,
+      "totalErrors": 15,
+      "failureRatePercentage": 54,
+      "criticalQuestionSample": "Los ribosomas son los organelos responsables de:",
+      "commonWrongOptionSelected": "C",
+      "affectedStudentsCount": 15
+    },
+    {
+      "conceptualTopic": "Tipos de células: procariotas y eucariotas",
+      "totalQuestionsEvaluated": 28,
+      "totalErrors": 11,
+      "failureRatePercentage": 39,
+      "criticalQuestionSample": "¿Qué estructura diferencia principalmente a una célula procariota de una eucariota?",
+      "commonWrongOptionSelected": "A",
+      "affectedStudentsCount": 11
+    },
+    {
+      "conceptualTopic": "Organelos celulares y producción de energía",
+      "totalQuestionsEvaluated": 28,
+      "totalErrors": 6,
+      "failureRatePercentage": 21,
+      "criticalQuestionSample": "¿Cuál es la principal función de la mitocondria en la célula eucariota?",
+      "commonWrongOptionSelected": "C",
+      "affectedStudentsCount": 6
+    },
+    {
+      "conceptualTopic": "Membrana plasmática y transporte celular",
+      "totalQuestionsEvaluated": 28,
+      "totalErrors": 3,
+      "failureRatePercentage": 11,
+      "criticalQuestionSample": "¿Cuál es la función de la membrana plasmática?",
+      "commonWrongOptionSelected": "D",
+      "affectedStudentsCount": 3
+    }
+  ]
+}

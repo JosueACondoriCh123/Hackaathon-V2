@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__claude_ai_Figma__use_figma",
+      "mcp__claude_ai_Figma__get_screenshot",
+      "Bash(curl -s -o C:/Users/HP/AppData/Local/Temp/claude/C--Users-HP-Documents-eduaiii-frontend/8b56d78c-c6e8-435f-b23f-f893001961a2/scratchpad/figma-final.png https://www.figma.com/api/mcp/asset/fc873622-f16b-4a80-be76-37f5bb0098fb)"
+    ]
+  }
+}
